@@ -1,0 +1,118 @@
+body{
+    background:#edf2f7;
+    font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+}
+
+.sidebar{
+    background:#121a2f;
+    color:white;
+    min-height:100vh;
+}
+
+.brand{
+    font-size:1.5rem;
+    font-weight:700;
+    padding:24px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.sidebar .list-group-item{
+    background:#121a2f;
+    color:#cfd8e3;
+    border:none;
+    padding:14px 20px;
+}
+
+.sidebar .list-group-item:hover{
+    background:#202b52;
+    color:white;
+}
+
+.sidebar .active{
+    background:#28346b !important;
+    border:none;
+}
+
+.bg-main{
+    background:#eef3fa;
+}
+
+.metric-card{
+    transition:0.3s;
+}
+
+.metric-card:hover{
+    transform:translateY(-3px);
+}
+
+.metric-title{
+    color:#8c99ad;
+    letter-spacing:1px;
+    font-weight:700;
+}
+
+.progress{
+    height:8px;
+}
+
+.live-dot{
+    width:10px;
+    height:10px;
+    border-radius:50%;
+    background:#22c55e;
+    display:inline-block;
+    animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+    0%{
+        transform:scale(1);
+        opacity:1;
+    }
+    50%{
+        transform:scale(1.5);
+        opacity:.6;
+    }
+    100%{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+button:focus,
+a:focus{
+    outline:3px solid #0d6efd;
+    outline-offset:2px;
+}
+
+.card{
+    border-radius:14px;
+}
+
+.modal-content{
+    border-radius:14px;
+}
+
+@media (max-width:768px){
+
+    .sidebar{
+        min-height:auto;
+    }
+
+    .brand{
+        justify-content:center;
+    }
+
+    .sidebar .list-group{
+        display:flex;
+        flex-direction:row;
+        overflow:auto;
+    }
+
+    .sidebar .list-group-item{
+        white-space:nowrap;
+    }
+
+}
